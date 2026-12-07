@@ -1,0 +1,64 @@
+/* 
+body {
+    background: #171717;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: violet;
+    margin-top: 100px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+button {
+    background: violet;
+    color: white;
+    border: none;
+    padding: 20px 50px;
+    font-size: 25px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: purple;
+} */
+
+
+
+body {
+    background: #171717;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: lime;
+    margin-top: 30px;
+}
+
+canvas {
+    background: #292929;
+    border: 3px solid lime;
+    border-radius: 10px;
+}
+
+button {
+    background: lime;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: green;
+}
